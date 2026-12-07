@@ -391,7 +391,7 @@
           <span class="brand__sub">Client Proposals Hub</span>
         </div>
       </div>
-      <div class="count-pill" id="projectCount">7 Active Projects</div>
+      <div class="count-pill" id="projectCount">8 Active Projects</div>
     </div>
   </header>
 
@@ -403,7 +403,7 @@
       <div class="controls">
         <input type="search" class="search" id="searchInput" placeholder="Search by company, city, or trade...">
         <div class="filters" role="tablist" aria-label="Filter projects">
-          <button class="filter-btn is-active" type="button" data-filter="all">All (7)</button>
+          <button class="filter-btn is-active" type="button" data-filter="all">All (8)</button>
           <button class="filter-btn" type="button" data-filter="construction">Construction &amp; Concrete</button>
           <button class="filter-btn" type="button" data-filter="carpentry">Carpentry &amp; Exterior</button>
           <button class="filter-btn" type="button" data-filter="landscaping">Landscaping &amp; Tree</button>
@@ -507,6 +507,18 @@
           colors: ["#0E2419", "#08683A", "#D4A73A"],
           desc: "4-season Billerica lawn maintenance, paver patio & snow removal site with custom hardscape visuals.",
           pages: ["services.html", "projects.html", "about.html", "process.html"]
+        },
+        {
+          name: "Brayan’s Finish",
+          repo: "Brayanfinish",
+          cat: "carpentry",
+          tag: "Finish Carpentry & Decks",
+          location: "Brockton, MA",
+          phone: "(857) 258-3648",
+          original: "",
+          colors: ["#1B2432", "#C98A42", "#F7F5F0"],
+          desc: "Interior, stair & deck finishing in Brockton, MA for doors, trim, baseboards, cabinets, stairs, and decks.",
+          pages: ["services.html", "gallery.html", "about.html", "process.html", "contact.html"]
         }
       ];
 
@@ -546,7 +558,7 @@
                 '<div class="card__actions">' +
                   '<a class="btn btn--primary" href="' + liveBase + '" target="_blank" rel="noopener">Live Preview</a>' +
                   '<a class="btn btn--ghost" href="' + repoUrl + '" target="_blank" rel="noopener">Repo</a>' +
-                  '<a class="btn btn--ghost" href="' + p.original + '" target="_blank" rel="noopener">Original</a>' +
+                  (p.original ? '<a class="btn btn--ghost" href="' + p.original + '" target="_blank" rel="noopener">Original</a>' : '') +
                 '</div>' +
               '</div>' +
             '</article>'
